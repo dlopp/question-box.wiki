@@ -22,6 +22,7 @@
   ```
 - ブランチ名のルール
   - feature ... 新規開発ブランチ
+  - refactor ... 機能開発以外の変更
   - hotfix ... issueとかのbugfixブランチ
 
 ## Commit
