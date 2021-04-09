@@ -32,3 +32,5 @@ package.jsonに書かれているversionが対応する分だけ上がり、CHEN
 それらの変更を最後にpushしてください。(タグはpushされないので、別でpushコマンドを打つ必要がある。)  
 `git push origin HEAD`  
 `git push origin --tags`  
+
+プルリクをマージして終了です
