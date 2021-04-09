@@ -14,13 +14,13 @@ v1.0.0の
 一番左を1増やしたいとき
 `yarn release:major`
 
-とターミナルに入力してください。
-そうすると、
-package.jsonに書かれているversionが対応する分だけ上がり、CHENGELOGが更新され、Gitのtagがつけられ、リリースコミットがされます。  
+とターミナルに入力してください。  
+そうすると、  
+package.jsonに書かれているversionが対応する分だけ上がり、CHENGELOGが更新され、Gitのtagがつけられ、リリースコミットがされます。    
 
-それらの変更を最後にpushしてください。(タグはpushされないので、別でpushコマンドを打つ必要がある。)
-`git push origin HEAD`
-`git push origin --tags`
+それらの変更を最後にpushしてください。(タグはpushされないので、別でpushコマンドを打つ必要がある。)  
+`git push origin HEAD`  
+`git push origin --tags`  
 
 ## ルール
 1. 直したいところが見つかったら、Issueを書く。
