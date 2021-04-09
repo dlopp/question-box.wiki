@@ -34,3 +34,11 @@ package.jsonに書かれているversionが対応する分だけ上がり、CHEN
 `git push origin --tags`  
 
 プルリクをマージして終了です
+
+## もし間違ったリリースコマンドを打ったら
+CHANGELOGの更新と、package.jsonの更新を含むリリースコミットを消す
+`git reset --hard "HEAD^"`
+tagを消す
+`git tag -d タグの名前`
+
+これでリリースコマンドを打つ前に戻ります。（たぶん）
