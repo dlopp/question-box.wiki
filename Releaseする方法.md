@@ -29,9 +29,8 @@ v1.0.0の
 そうすると、  
 package.jsonに書かれているversionが対応する分だけ上がり、CHENGELOGが更新され、Gitのtagがつけられ、リリースコミットがされます。    
 
-それらの変更を最後にpushしてください。(タグはpushされないので、別でpushコマンドを打つ必要がある。)  
-`git push origin HEAD`  
-`git push origin --tags`  
+それらの変更を最後にpushしてください。（タグごと）
+`git push --follow-tags origin main`
 
 プルリクをマージして終了です
 
