@@ -33,7 +33,6 @@
     # 対話が始まります。該当する内容がない場合はenterを押すことでskipできます。
     # 対話中にコミットやめたくなったら、ctrl + c で対話から抜けられます。
   ```
-- lint-stagedを使っているので、pre-commitが走ります。commitでエラーが出た場合は、`yarn format`を実行してから差分を含めて`git add`し、再度コミットしてください。ここでもエラーが出る場合は、相談する。
 - 日本語 japanese!!
 
 ## Pull Request
@@ -87,7 +86,6 @@
   git add 変更したfilename
   # 6
   git cz
-  # コミットに失敗したら、yarn formatしてから変更内容を含めてgit add しても一回git cz
   # 7
   # 8
   git push origin HEAD
